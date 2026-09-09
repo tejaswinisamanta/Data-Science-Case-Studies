@@ -1,1 +1,2 @@
-# Data-Science-Case-Studies
+# Girls Who Code
+## Case Studies
